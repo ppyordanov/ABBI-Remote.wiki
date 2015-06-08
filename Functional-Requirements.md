@@ -13,8 +13,8 @@ Functional requirements using the MoSCoW rating system:
 - battery warnings (flag activation) **M**
 - battery animations **C**
 - sound modes **S**
-  - continuous playback 
-  - intermittent playback
+  - continuous playback (pitch, volume)
+  - intermittent playback (stream 1,2: pitch, volume, beats per minute /BPM/, stream equality)
   - .wav file playback
 - bluetooth device scanning **M**
 - multiple bluetooth device connection - using a multi-threading implementation **S**
