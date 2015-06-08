@@ -6,6 +6,7 @@ Functional requirements using the MoSCoW rating system:
 - sound status
 - sound volume
 - battery warnings
+- battery animations
 - sound modes
   - continuous playback
   - intermittent playback
@@ -15,7 +16,15 @@ Functional requirements using the MoSCoW rating system:
 - activity levels detection
 - motion detection (external libraries/ code inclusion)
 - data logging functionality to be used by the server application
+- bracelet status modes
 
 **Web Server**:
 
+- client data logging
+- data statistics display
+- sorted statistical data based on user-specific filters
+- control bracelet configuration wirelessly
+- check bracelet status (modes, settings, etc.)
 - activity levels visualization (using the data logs for the gyroscope, compas and accelerometer sensors)
+
+*Kinect interaction facilitation
