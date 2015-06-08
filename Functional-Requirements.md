@@ -16,15 +16,16 @@ Functional requirements using the MoSCoW rating system:
 - activity levels detection
 - motion detection (external libraries/ code inclusion)
 - data logging functionality to be used by the server application
-- bracelet status modes
+- bracelet status modes (hyper-active, moving, idle)
 
 **Web Server**:
 
 - client data logging
 - data statistics display
-- sorted statistical data based on user-specific filters
+- sorted statistical data based on user-specific filters (most, least active bracelet)
 - control bracelet configuration wirelessly
 - check bracelet status (modes, settings, etc.)
+- DiscoverMyAbbi functionality
 - activity levels visualization (using the data logs for the gyroscope, compas and accelerometer sensors)
 - possibly store bracelet meta-data (ID, description)
 
