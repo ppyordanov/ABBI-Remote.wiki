@@ -32,7 +32,7 @@ Functional requirements using the MoSCoW rating system:
 - control bracelet configuration wirelessly **W**
 - check bracelet status (modes, settings, etc.) **W**
 - DiscoverMyAbbi functionality **W**
-- activity levels visualization (using the data logs for the gyroscope, compas and accelerometer sensors) **S**
+- activity levels visualization (using the data logs for the gyroscope, compass and accelerometer sensors) **S**
 - possibly store bracelet meta-data (ID, description) **C**
 
 *Kinect interaction facilitation
