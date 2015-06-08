@@ -1,32 +1,38 @@
 Functional requirements using the MoSCoW rating system:
 
+- (**M**) - must have
+- (**S**) - should have
+- (**C**) - could have
+- (**W**) - would have
+
 **Android client**:
 
-- battery status
-- sound status
-- sound volume
-- battery warnings
-- battery animations
-- sound modes
-  - continuous playback
+- battery status **M**
+- sound status (mute, unmute) **M**
+- sound volume (% representation) **M**
+- battery warnings (flag activation) **M**
+- battery animations **C**
+- sound modes **S**
+  - continuous playback 
   - intermittent playback
   - .wav file playback
-- bluetooth device scanning
-- multiple bluetooth device connection - using a multi-threading implementation
-- activity levels detection
-- motion detection (external libraries/ code inclusion)
-- data logging functionality to be used by the server application
-- bracelet status modes (hyper-active, moving, idle)
+- bluetooth device scanning **M**
+- multiple bluetooth device connection - using a multi-threading implementation **S**
+- activity levels detection **M**
+- motion detection (external libraries/ code inclusion) **C**
+- data logging functionality to be used by the server application **S**
+- bracelet status modes (hyper-active, moving, idle) **S**
+- bracelet status update propagation to server **C**
 
 **Web Server**:
 
-- client data logging
-- data statistics display
-- sorted statistical data based on user-specific filters (most, least active bracelet)
-- control bracelet configuration wirelessly
-- check bracelet status (modes, settings, etc.)
-- DiscoverMyAbbi functionality
-- activity levels visualization (using the data logs for the gyroscope, compas and accelerometer sensors)
-- possibly store bracelet meta-data (ID, description)
+- client data logging **M**
+- data statistics display **M**
+- sorted statistical data based on user-specific filters (most, least active bracelet) **C**
+- control bracelet configuration wirelessly **W**
+- check bracelet status (modes, settings, etc.) **W**
+- DiscoverMyAbbi functionality **W**
+- activity levels visualization (using the data logs for the gyroscope, compas and accelerometer sensors) **S**
+- possibly store bracelet meta-data (ID, description) **C**
 
 *Kinect interaction facilitation
