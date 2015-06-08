@@ -1,0 +1,1 @@
+This page contains the UML sequence diagram representing the interactions between the system and its potential users.
