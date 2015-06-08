@@ -26,5 +26,6 @@ Functional requirements using the MoSCoW rating system:
 - control bracelet configuration wirelessly
 - check bracelet status (modes, settings, etc.)
 - activity levels visualization (using the data logs for the gyroscope, compas and accelerometer sensors)
+- possibly store bracelet meta-data (ID, description)
 
 *Kinect interaction facilitation
