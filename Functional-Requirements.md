@@ -23,6 +23,7 @@ Functional requirements using the MoSCoW rating system:
 - data logging functionality to be used by the server application **S**
 - bracelet status modes (hyper-active, moving, idle) **S**
 - bracelet status update propagation to server **C**
+- accessibility integration (using the 'explore by touch' feature provided by Android's TalkBack) **S**
 
 **Web Server**:
 
@@ -34,5 +35,6 @@ Functional requirements using the MoSCoW rating system:
 - DiscoverMyAbbi functionality **W**
 - activity levels visualization (using the data logs for the gyroscope, compass and accelerometer sensors) **S**
 - possibly store bracelet meta-data (ID, description) **C**
+- accessibility integration (strategically placed UI elements and feature descriptions to be easily accessible) **S**
 
 *Kinect interaction facilitation
