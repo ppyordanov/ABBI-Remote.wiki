@@ -27,3 +27,4 @@ General user personas description:
       * dynamic - the environment is constantly changing (influenced by external factors) during the process of interaction and learning (example: public places)
       * static - the environment remains the same/ relatively unchanged during the process of interaction (example: personal bedroom) 
       * partially observable - the potential user's surroundings are, in most cases, partially observable; this is partly influenced by the fact that visual stimuli cannot ve perceived at all or the user needs assisstive technology - such as magnifying software to interact with the application (in the case of partial blindness)
+  * deterministic/ stochastic task environment - in essence, the distinction between events in which the user interacts with others to produce a desired outcome and events which the user undertakes by themselves
