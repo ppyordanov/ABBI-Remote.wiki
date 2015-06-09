@@ -7,7 +7,6 @@ Project-related materials are contained on this wiki page:
 **Web Server**
 
 - web application frameworks comparison - http://en.wikipedia.org/wiki/Comparison_of_web_application_frameworks
-- 
 
 **General**
 
