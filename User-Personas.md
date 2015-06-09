@@ -15,5 +15,7 @@ General user personas description:
        * familiar settings: home, personal room, known open space; improve environment interaction performance
        * unfamiliar settings: places that have not been visited before; catalyse the learning process when familiarizing with the environment
 * user's typical environment:
-  * dynamic/ static - the environment is constantly changing (influenced by external factors) during the process of interaction and learning (example: public places); static - the environment remains the same/ relatively unchanged during the process of interaction (example: personal bedroom) 
+  * dynamic/ static:
+      * the environment is constantly changing (influenced by external factors) during the process of interaction and learning (example: public places)
+      * static - the environment remains the same/ relatively unchanged during the process of interaction (example: personal bedroom) 
   * sd 
