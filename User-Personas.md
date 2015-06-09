@@ -6,6 +6,14 @@ General user personas description:
   - it is also aimed for use by researchers and experimenters during their studies, suggesting that all age groups need to be considered
 - target gender: male and female persons
 - level of education: does not apply
+- physical condition:
+  - disability: 
+     - people with impaired vision (due to age-related sight loss or other causes)
+     - total blindness (congenital or adventitous)
+  - people with no disabilities:
+     - experimenters (example: research students)
+     - blind children's parents (in order to assist the child's interactions with the surrounding environment)
+     - small children - the sound signals emitted by the ABBI bracelet could help small children to gain spatial cognition quicker in a non-intrusive way
 
 **User Motivation**
 
@@ -16,6 +24,6 @@ General user personas description:
        * unfamiliar settings: places that have not been visited before; catalyse the learning process when familiarizing with the environment
 * user's typical environment:
   * dynamic/ static:
-      * the environment is constantly changing (influenced by external factors) during the process of interaction and learning (example: public places)
+      * dynamic - the environment is constantly changing (influenced by external factors) during the process of interaction and learning (example: public places)
       * static - the environment remains the same/ relatively unchanged during the process of interaction (example: personal bedroom) 
-  * sd 
+      * partially observable - the potential user's surroundings are, in most cases, partially observable
