@@ -11,3 +11,4 @@
 - optimized UI
 - continuois evaluation and UI redesign
 - an average normal user should be able to successfully interact with the server within 1 hour of usage
+- designing for blind parents
